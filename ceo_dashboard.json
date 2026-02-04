@@ -1,0 +1,39 @@
+{
+    "financial_summary": {
+        "total_investment": 2805000,
+        "expected_roi": "3.1x",
+        "payback_period_months": 14
+    },
+    "departmental_plans": [
+        {
+            "department": "SALES",
+            "budget": 595000,
+            "confidence_score": 0.78
+        },
+        {
+            "department": "MARKETING",
+            "budget": 555000,
+            "confidence_score": 0.72
+        },
+        {
+            "department": "FINANCE",
+            "budget": 80000,
+            "confidence_score": 0.82
+        },
+        {
+            "department": "OPERATIONS",
+            "budget": 730000,
+            "confidence_score": 0.75
+        },
+        {
+            "department": "SUPPORT",
+            "budget": 475000,
+            "confidence_score": 0.8
+        },
+        {
+            "department": "HR",
+            "budget": 370000,
+            "confidence_score": 0.77
+        }
+    ]
+}
